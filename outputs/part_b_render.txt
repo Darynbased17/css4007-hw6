@@ -1,0 +1,41 @@
+
+[41mS[0mFFF
+FHFH
+FFFH
+HFFG
+
+  (Down)
+SFFF
+[41mF[0mHFH
+FFFH
+HFFG
+
+  (Down)
+SFFF
+FHFH
+[41mF[0mFFH
+HFFG
+
+  (Right)
+SFFF
+FHFH
+F[41mF[0mFH
+HFFG
+
+  (Right)
+SFFF
+FHFH
+FF[41mF[0mH
+HFFG
+
+  (Down)
+SFFF
+FHFH
+FFFH
+HF[41mF[0mG
+
+  (Right)
+SFFF
+FHFH
+FFFH
+HFF[41mG[0m
